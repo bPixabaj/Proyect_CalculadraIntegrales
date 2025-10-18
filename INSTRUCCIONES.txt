@@ -1,0 +1,138 @@
+╔════════════════════════════════════════════════════════════════════╗
+║  CALCULADORA DE DERIVADAS E INTEGRALES - VERSIÓN COMPLETA 2.0    ║
+╚════════════════════════════════════════════════════════════════════╝
+
+📋 REQUISITOS:
+- Java JDK 8 o superior instalado
+- Variable de entorno JAVA_HOME configurada (opcional)
+
+🚀 COMPILAR Y EJECUTAR:
+
+  Opción 1: Usando scripts batch (Windows)
+  ─────────────────────────────────────────
+  1. Doble clic en: compilar.bat
+  2. Doble clic en: ejecutar.bat
+
+  Opción 2: Usando línea de comandos
+  ──────────────────────────────────
+  Compilar:
+    javac -d build/classes -sourcepath src src/calculadora/Main.java
+
+  Ejecutar:
+    java -cp build/classes calculadora.Main
+
+  Opción 3: Usando NetBeans
+  ─────────────────────────
+  1. Abrir NetBeans
+  2. File → Open Project
+  3. Seleccionar esta carpeta
+  4. Presionar F6 para ejecutar
+
+  Opción 4: Usando Apache Ant (si está instalado)
+  ───────────────────────────────────────────────
+  ant compile
+  ant jar
+  ant run
+
+📦 GENERAR JAR EJECUTABLE:
+
+  Si tienes el comando 'jar' disponible:
+    jar cvfm dist/CalculadoraDerivadasIntegrales.jar manifest.mf -C build/classes .
+
+  Ejecutar el JAR:
+    java -jar dist/CalculadoraDerivadasIntegrales.jar
+
+🧹 LIMPIAR ARCHIVOS COMPILADOS:
+
+  Windows: Doble clic en limpiar.bat
+
+  Manual:
+    - Eliminar carpeta build/
+    - Eliminar carpeta dist/
+
+💡 USO DE LA APLICACIÓN (VERSIÓN 2.0):
+
+  PANEL DE FUNCIÓN:
+  ─────────────────
+  1. Ingresar función matemática
+     Ejemplos: x^2, 3x^2 + 2x - 1, sin(x), e^x, ln(x)
+
+  2. Seleccionar variable (x o y)
+
+  PANEL DE PARÁMETROS:
+  ───────────────────
+  3. Punto: Para derivadas en punto específico (ej: 3)
+
+  4. Límite inferior: Para integrales definidas (ej: 0)
+
+  5. Límite superior: Para integrales definidas (ej: 2)
+
+  OPERACIONES DISPONIBLES:
+  ────────────────────────
+  • Derivar (Simbólica) → Calcula f'(x) algebraicamente
+    Ejemplo: f(x) = x^2 → f'(x) = 2x
+
+  • Derivar en Punto → Calcula f'(a) numéricamente
+    Ejemplo: f(x) = x^2, a = 3 → f'(3) = 6
+
+  • Integrar (Indefinida) → Calcula ∫f(x)dx + C
+    Ejemplo: ∫x^2 dx = x^3/3 + C
+
+  • Integrar (Definida) → Calcula ∫[a,b]f(x)dx
+    Ejemplo: ∫[0,2]x^2 dx = 2.666667
+
+  CONTROLES:
+  ─────────
+  • Limpiar → Borra todos los campos
+  • Salir → Cierra la aplicación
+  • ? → Muestra ayuda de sintaxis y operaciones
+
+  6. Ver el resultado detallado en el área de texto inferior
+
+📖 FUNCIONES SOPORTADAS:
+
+  Potencias:         x^2, x^3, x^n
+  Polinomios:        3x^2 + 2x - 1
+  Trigonométricas:   sin(x), cos(x), tan(x)
+  Exponencial:       e^x, exp(x)
+  Logaritmo:         ln(x)
+  Inverso:           1/x
+
+🏗️ ESTRUCTURA DEL PROYECTO:
+
+  src/calculadora/
+  ├── ui/              → Interfaz gráfica
+  ├── logic/           → Lógica de cálculo
+  ├── model/           → Modelos de datos
+  ├── utils/           → Utilidades
+  └── Main.java        → Clase principal
+
+📚 DOCUMENTACIÓN:
+
+  - README.md → Documentación general del proyecto
+  - CLAUDE.md → Guía para desarrollo con Claude Code
+
+❓ PROBLEMAS COMUNES:
+
+  Problema: "javac no se reconoce como comando"
+  Solución: Agregar Java al PATH o usar ruta completa
+
+  Problema: "jar no se reconoce como comando"
+  Solución: Usar NetBeans o ejecutar directamente con java -cp
+
+  Problema: "Error al compilar"
+  Solución: Verificar que todos los archivos .java estén presentes
+
+═══════════════════════════════════════════════════════════════
+Creado por: Byron
+Fecha: Octubre 2025
+Versión: 2.0 - VERSIÓN COMPLETA
+
+NUEVAS CARACTERÍSTICAS v2.0:
+✅ Derivadas simbólicas (f'(x))
+✅ Derivadas en punto específico (f'(a) = número)
+✅ Integrales indefinidas (∫f(x)dx + C)
+✅ Integrales definidas (∫[a,b]f(x)dx = número)
+✅ Evaluador matemático numérico completo
+✅ Interfaz gráfica mejorada con 4 operaciones
+═══════════════════════════════════════════════════════════════

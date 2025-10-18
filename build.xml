@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project name="CalculadoraDerivadasIntegrales" default="default" basedir=".">
+    <description>Builds, tests, and runs the project CalculadoraDerivadasIntegrales.</description>
+    <import file="nbproject/build-impl.xml"/>
+
+    <target name="jar" depends="compile">
+        <jar destfile="dist/CalculadoraDerivadasIntegrales.jar" basedir="build/classes">
+            <manifest>
+                <attribute name="Main-Class" value="calculadora.Main"/>
+            </manifest>
+        </jar>
+    </target>
+
+    <target name="run" depends="jar">
+        <java jar="dist/CalculadoraDerivadasIntegrales.jar" fork="true"/>
+    </target>
+</project>
